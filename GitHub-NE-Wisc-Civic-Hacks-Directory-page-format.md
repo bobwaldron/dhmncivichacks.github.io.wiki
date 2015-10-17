@@ -1,6 +1,8 @@
 ## NE Wisconsin Civic Hacks Registry
 
 ### “Is It Recycling Week?”
+
+### Clients
 We have a growing list of clients and apis around determining the recycling day of a given location.
 
 * Android App -- Appleton, 
@@ -8,9 +10,12 @@ We have a growing list of clients and apis around determining the recycling day 
 * Web App -- Appleton
 * Outagamie County recycling route geodata
 
-### Municipal APIs
+### API Contract/Specs
 
 * Civic Hack API Locator
+
+### Municipal APIs adhering to the above contract
+
 * AppletonAPI
 * Greenville API
 * Oshkosh API (in-progress by Christian L)
