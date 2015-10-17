@@ -4,20 +4,20 @@
 We have a growing list of clients and apis around determining the recycling day of a given location.
 
 Android App -- Appleton, 
-	Pebble App -- Appleton, Greenville
-	Web App -- Appleton
+Pebble App -- Appleton, Greenville
+Web App -- Appleton
 	
-	Outagamie County recycling route geodata
+Outagamie County recycling route geodata
 
-Municipal APIs
+### Municipal APIs
 
-Civic Hack API Locator	
+Civic Hack API Locator
 AppletonAPI
-	Greenville API
-	Oshkosh API (in-progress by Christian L)
-	Outagamie County API
+Greenville API
+Oshkosh API (in-progress by Christian L)
+Outagamie County API
 
-Misc Civic Hacks
+### Misc Civic Hacks
 
-	NE Wisc Civic Hacks Directory
-	Appleton Bus GTFS (in-progress)
+NE Wisc Civic Hacks Directory
+Appleton Bus GTFS (in-progress)
