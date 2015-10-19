@@ -1,7 +1,7 @@
 ## NE Wisconsin Civic Hacks Registry
 
 ### Clients for “Is It Recycling Week?”
-We have a growing list of clients and apis around determining the recycling day of a given location.
+We have a growing list of clients around determining the recycling day of a given location.
 
 * Android App -- Appleton, 
 * Pebble App -- Appleton, Greenville
